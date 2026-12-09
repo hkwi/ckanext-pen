@@ -27,7 +27,7 @@ keywords = [
 ]
 
 dependencies = [
-    "authlib==1.9.10",
+    "authlib==1.9.11",
 ]
 
 [project.urls]
